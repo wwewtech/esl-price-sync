@@ -8,7 +8,7 @@ Synchronizes retail price masters (ERP/POS) to Electronic Shelf Label (ESL) tag 
 npx skills add wwewtech/esl-price-sync
 ```
 
-**[Live Showcase & Pipeline Simulator](https://wwewtech.github.io/esl-price-sync/)** • **[skills.sh](https://skills.sh/wwewtech/esl-price-sync)** • **[SKILL.md](SKILL.md)** • **[GitHub](https://github.com/wwewtech/esl-price-sync)**
+**[Live Showcase & Pipeline Simulator](https://wwewtech.github.io/esl-price-sync/)** • **[skills.sh](https://skills.sh/wwewtech/esl-price-sync)** • **[SKILL.md](skills/esl-price-sync/SKILL.md)** • **[GitHub](https://github.com/wwewtech/esl-price-sync)**
 
 ---
 
